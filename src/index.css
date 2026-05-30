@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 14% 2% / 0;
+    --foreground: 0 0% 96%;
+
+    --card: 240 10% 5%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 240 10% 5%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 220 100% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 38% 61%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 9% 46%;
+    --muted-foreground: 220 9% 60%;
+
+    --accent: 220 100% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 15%;
+    --input: 240 6% 15%;
+    --ring: 220 100% 55%;
+
+    --radius: 0.5rem;
+
+    --bmw-blue: 220 100% 55%;
+    --bmw-gold: 38 38% 61%;
+    --bmw-dark: 240 14% 2%;
+    --bmw-surface: 240 10% 7%;
+
+    --sidebar-background: 240 10% 5%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 220 100% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 10% 10%;
+    --sidebar-accent-foreground: 0 0% 96%;
+    --sidebar-border: 240 6% 15%;
+    --sidebar-ring: 220 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    @apply min-h-screen w-full text-foreground;
+    background: transparent !important;
+  }
+
+  body {
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.40), rgba(0, 0, 0, 0.40)),
+      url('/bmw-bg.png') !important;
+    background-size: cover !important;
+    background-position: center 0%;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    background-color: #000 !important;
+    color: #ffffff !important;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    cursor: none;
+    overflow-x: hidden;
+  }
+
+  /* Force transparency for all structural containers */
+  main,
+  footer,
+  nav,
+  .bg-background,
+  .bg-card,
+  section {
+    background-color: transparent !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+  }
+
+  .font-display {
+    font-family: 'Orbitron', sans-serif;
+  }
+
+  .font-heading {
+    font-family: 'Syne', sans-serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: hsla(220, 100%, 55%, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsla(220, 100%, 55%, 0.2);
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 20px hsla(220, 100%, 55%, 0.4), 0 0 60px hsla(220, 100%, 55%, 0.1);
+  }
+
+  .glow-blue-border {
+    box-shadow: 0 0 15px hsla(220, 100%, 55%, 0.3), inset 0 0 15px hsla(220, 100%, 55%, 0.05);
+    border: 1px solid hsla(220, 100%, 55%, 0.5);
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(38, 38%, 61%), hsl(38, 50%, 75%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+.bg-scanline {
+  background: linear-gradient(to bottom,
+      transparent 50%,
+      rgba(255, 255, 255, 0.05) 50%);
+  background-size: 100% 4px;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(240, 14%, 2%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(220, 100%, 55%);
+  border-radius: 3px;
+}
