@@ -34,7 +34,7 @@ A 5-page cinematic BMW showcase with 3D car models, scroll-driven animations, an
 - Model selector, exterior color (8 swatches), interior trim, wheel styles, M packages
 - Live price calculator, "Save Configuration" button, "Request Test Drive" modal
 
-### Page 4 — Gallery
+### Page 4 — Gallry
 - Masonry grid with 12+ Unsplash BMW images
 - Hover overlays, full-screen lightbox with navigation
 - Filter tabs (All / M Series / SUV / Electric / Concept), smooth rearrange animation

@@ -12,7 +12,7 @@ import PageTransition from "./components/PageTransition";
 import Index from "./pages/Index";
 import Models from "./pages/Models";
 import Configurator from "./pages/Configurator";
-import Gallery from "./pages/Gallery";
+import Gallry from "./pages/Gallry";
 import Experience from "./pages/Experience";
 import NotFound from "./pages/NotFound";
 
@@ -26,7 +26,7 @@ const AnimatedRoutes = () => {
         <Route path="/" element={<PageTransition><Index /></PageTransition>} />
         <Route path="/models" element={<PageTransition><Models /></PageTransition>} />
         <Route path="/configurator" element={<PageTransition><Configurator /></PageTransition>} />
-        <Route path="/gallery" element={<PageTransition><Gallery /></PageTransition>} />
+        <Route path="/Gallry" element={<PageTransition><Gallry /></PageTransition>} />
         <Route path="/experience" element={<PageTransition><Experience /></PageTransition>} />
         <Route path="*" element={<NotFound />} />
       </Routes>

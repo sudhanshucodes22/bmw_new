@@ -7,7 +7,7 @@ const navLinks = [
   { label: "Models", path: "/models" },
   { label: "Experience", path: "/experience" },
   { label: "Configure", path: "/configurator" },
-  { label: "Gallery", path: "/gallery" },
+  { label: "Gallry", path: "/Gallry" },
 ];
 
 const Navbar = () => {

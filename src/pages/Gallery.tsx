@@ -25,7 +25,7 @@ const filters = [
   { label: "Concept Cars", value: "concept" },
 ];
 
-const Gallery = () => {
+const Gallry = () => {
   const [filter, setFilter] = useState("all");
   const [lightbox, setLightbox] = useState<number | null>(null);
 
@@ -43,7 +43,7 @@ const Gallery = () => {
     <div className="min-h-screen bg-background pt-28 pb-12">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="text-center mb-12">
-          <h1 className="font-display text-3xl md:text-5xl tracking-wider mb-3">GALLERY</h1>
+          <h1 className="font-display text-3xl md:text-5xl tracking-wider mb-3">Gallry</h1>
           <p className="text-muted-foreground text-sm font-light">A visual celebration of BMW design</p>
         </motion.div>
 
@@ -113,4 +113,4 @@ const Gallery = () => {
   );
 };
 
-export default Gallery;
+export default Gallry;
